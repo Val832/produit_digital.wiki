@@ -1,19 +1,16 @@
-**Definition of Done**
-- Des maquettes d’interface sont construites et permettent de comprendre le parcours de l’utilisateur au sein de l’application
-- Une roadmap produit détaillée par compétences est construite & découpée dans le temps en différents lots de valeur
-- La variable d’intérêt & les variables explicatives sont présentées de façon explicite & documentées au sein du rapport
-- Un premier script python exécutable est disponible au sein du projet Github validant l’autonomie de l’équipe dans l’utilisation des outils de développements
+**Objectifs pour le 20.10.2023**
+- Réfléchir à un produit qui répond à un besoin client
+- Réaliser une Roadmap qui présente les objectifs des différentes étapes du projet
+- Obtenir un jeu de données obtenu avec un scraping 
+- Réaliser un premier script Python exécutable
+- Mise en place d'un Github
+- Réaliser une maquette de l'interface VBA et commencer à coder en VBA
+- Recherche sur les modèles de prédiction
 
-**Objectifs** : 
-- Concevoir un **produit analytics** en réponse à un besoin client identifié
-- Construire la **Roadmap** produit découpant les étapes en différents lots de valeurs 
-- Construire un premier **jeu de données** permettant de traiter la problématique
-- Valider la prise en main du **setup de développeur**
-
-Afin d'atteindre les objectifs, nous avons : 
-- Choix des rôles et du sujet, mise en place du git
+**Nous avons répartis ces objectifs de la manière suivante**
+- Choix des rôles et du sujet, mise en place du Github
 - Récolter les données en lignes *(Valentin)*
-- Établir la RoadMap et le sprint suivant *(Nathan)*
+- Établir la Roadmap et le sprint suivant *(Nathan)*
 - Maquette du formulaire et commencer à coder en VBA *(Garance)*
 - Recherche et documentation sur les modèles de Scoring *(Sandrine)*
 - Documentation des variables *(Abdoul Bachir)*
