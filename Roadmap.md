@@ -1,1 +1,3 @@
-[Roadmap_Scoring.pdf](https://github.com/Val832/produit_digital/files/13045156/Roadmap_Scoring.pdf)
+
+![Roadmap](https://github.com/Val832/produit_digital/assets/147398819/65a69fe7-17aa-4bf1-a618-021406972dd5)
+
