@@ -6,7 +6,7 @@
 - Faire une première documentation sur un modèle de prédiction
 - Réaliser une documentation sur le besoin client
 
-**DoD**
+**Definition of Done (DoD)**
 - Une base de données comportant des données de plusieurs composants d'un ordinateur
 - Un premier script Python exécutable
 - Une maquette de l'interface VBA
