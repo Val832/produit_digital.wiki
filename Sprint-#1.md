@@ -1,19 +1,15 @@
 **Objectifs pour le 20.10.2023**
-- Réfléchir à un produit qui répond à un besoin client
-- Réaliser une Roadmap qui présente les objectifs des différentes étapes du projet
-- Obtenir un jeu de données obtenu avec un scraping 
+- Faire un scraping de données 
 - Réaliser un premier script Python exécutable
-- Mise en place d'un Github
-- Réaliser une maquette de l'interface VBA et commencer à coder en VBA
-- Recherche sur les modèles de prédiction
+- Réaliser une maquette de l'interface VBA
+- Faire une première version du formulaire VBA 
+- Faire une première documentation sur un modèle de prédiction
+- Réaliser une documentation sur le besoin client
 
-**Nous avons répartis ces objectifs de la manière suivante**
-- Choix des rôles et du sujet, mise en place du Github
-- Récolter les données en lignes *(Valentin)*
-- Établir la Roadmap et le sprint suivant *(Nathan)*
-- Maquette du formulaire et commencer à coder en VBA *(Garance)*
-- Recherche et documentation sur les modèles de Scoring *(Sandrine)*
-- Documentation des variables *(Abdoul Bachir)*
-
-
-
+**DoD**
+- Une base de données comportant des données de plusieurs composants d'un ordinateur
+- Un premier script Python exécutable
+- Une maquette de l'interface VBA
+- Un formulaire VBA demandant à l'utilisateur ses habitudes d'utilisation de son ordinateur
+- Une documentation sur un modèle de prédiction permettant d'expliquer les résultats obtenus par cette application
+- Une documentation expliquant à quel besoin répond cette application
