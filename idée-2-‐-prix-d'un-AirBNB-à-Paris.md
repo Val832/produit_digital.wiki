@@ -1,7 +1,8 @@
 # Algorithme de Recommandation du prix d'un bien immobilier parisien sur une application de location courte durée.
 
-Les données sont issues de la source suivante : 
-*mettre le lien de la base*
+Les données sont issues de [ce lien.](https://public.opendatasoft.com/explore/dataset/airbnb-listings/table/?flg=fr-fr&disjunctive.host_verifications&disjunctive.amenities&disjunctive.features&refine.city=Paris)
+
+
 
 ## Les différents aspects du projet
 
